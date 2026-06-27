@@ -1,0 +1,6 @@
+# 番茄钟 运行时依赖
+# 注意：winsound 是 Python 自带（仅 Windows），无需安装。
+customtkinter>=5.2.2
+pygame>=2.5.0
+# pyinstaller 仅在打包时需要，可单独安装：
+#   pip install pyinstaller
